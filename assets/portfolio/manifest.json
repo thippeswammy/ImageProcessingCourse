@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 2,
+  "owner": "thippeswammy",
+  "repo": "ImageProcessingCourse",
+  "updatedAt": "2026-12-12T16:13:25Z",
+  "items": [
+    {
+      "type": "image",
+      "src": "01_bit_depth_quantization.webp",
+      "title": "Week 1 \u00b7 Q1: Intensity Bit-Depth Quantization (8-Bit to 1-Bit)",
+      "width": 1242,
+      "height": 817,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "02_spatial_filtering_downsampling.webp",
+      "title": "Week 1 \u00b7 Q2 & Q4: Spatial Averaging & Block Resolution Downsampling",
+      "width": 1150,
+      "height": 817,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "03_geometric_transforms.webp",
+      "title": "Week 1 \u00b7 Q3: Geometric Rotation & Affine Warping (+45\u00b0 / +90\u00b0 / Scaled)",
+      "width": 939,
+      "height": 817,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "04_dct_jpeg_quantization.webp",
+      "title": "Week 2 \u00b7 Q2 & Q6: 8\u00d78 Block 2D DCT Transform & JPEG Quantization Error",
+      "width": 1044,
+      "height": 817,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "05_fft_frequency_filtering.webp",
+      "title": "Week 2 \u00b7 Q5: 2D FFT Spectrum & Low-Pass / High-Pass Frequency Filtering",
+      "width": 1155,
+      "height": 817,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "06_prediction_error_entropy.webp",
+      "title": "Week 2 \u00b7 Q6: Spatial Prediction Error & Entropy Histogram Analysis",
+      "width": 1290,
+      "height": 816,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "07_histogram_equalization.webp",
+      "title": "Week 3 \u00b7 Q1: CDF Histogram Equalization & Dynamic-Range Enhancement",
+      "width": 1289,
+      "height": 817,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "08_salt_pepper_median_filter.webp",
+      "title": "Week 3 \u00b7 Q3: Salt-and-Pepper Noise & Median Filter Restoration",
+      "width": 1150,
+      "height": 817,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "09_gaussian_nlm_denoising.webp",
+      "title": "Week 3 \u00b7 Q4 & Q5: Non-Local Means & Multi-Frame Gaussian Denoising",
+      "width": 1225,
+      "height": 817,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "10_edge_detection_suite.webp",
+      "title": "Week 3 \u00b7 Q5: Edge Detection Suite (Sobel \u00b7 Laplacian \u00b7 Canny)",
+      "width": 1150,
+      "height": 817,
+      "fit": "contain"
+    }
+  ]
+}
